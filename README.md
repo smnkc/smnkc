@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://apps.apple.com/tr/developer/osman-akca/id6790440643">
+<a href="https://apps.apple.com/tr/developer/serife-akca/id6808198942">
   <img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
 </a>
 <a href="https://apps.osmanakca.org">
@@ -57,7 +57,7 @@
 | **SafeBreaker** | Bulmaca | Kasa açma ve şifre kırma üzerine mantık bulmaca oyunu | [App Store ↗](https://apps.apple.com/tr/app/safebreaker-code-puzzle/id6802415625) |
 | **Prayer Times Geographical** | Yaşam | Çevrimdışı coğrafi namaz vakitleri, kıble pusulası ve tesbihat | [App Store ↗](https://apps.apple.com/tr/app/prayer-times-geographical/id6790794140) |
 
-Diğer tüm iOS uygulama ve oyunlarım için → [**App Store Geliştirici Sayfası**](https://apps.apple.com/tr/developer/osman-akca/id6790440643) · [**apps.osmanakca.org**](https://apps.osmanakca.org)
+Diğer tüm iOS uygulama ve oyunlarım için → [**App Store Geliştirici Sayfası**](https://apps.apple.com/tr/developer/serife-akca/id6808198942) · [**apps.osmanakca.org**](https://apps.osmanakca.org)
 
 ---
 
